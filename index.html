@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<title>Portfolio Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body, h1,h2,h3,h4,h5,h6, p {font-family: "Montserrat", sans-serif}
+.w3-row-padding img {margin-bottom: 12px}
+.w3-sidebar {width: 120px;background: #222;}
+#main {margin-left: 120px}
+@media only screen and (max-width: 600px) {#main {margin-left: 0}}
+.w3-card {
+  background:#1c1c1c;
+  color:#ddd;
+  padding:16px;
+  border-radius:8px;
+  margin-bottom:32px;
+}
+</style>
+<body class="w3-black">
+
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
+  <img src="Minn Chit Thu.jpg" style="width:100%">
+  <a href="#" class="w3-bar-item w3-button w3-padding-large w3-black">
+    <i class="fa fa-home w3-xxlarge"></i>
+    <p>HOME</p>
+  </a>
+  <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+    <i class="fa fa-user w3-xxlarge"></i>
+    <p>ABOUT</p>
+  </a>
+  <a href="#projects" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+    <i class="fa fa-eye w3-xxlarge"></i>
+    <p>PROJECTS</p>
+  </a>
+  <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+    <i class="fa fa-envelope w3-xxlarge"></i>
+    <p>CONTACT</p>
+  </a>
+</nav>
+
+<!-- Navbar (mobile) -->
+<div class="w3-top w3-hide-large w3-hide-medium" id="myNavbar">
+  <div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
+    <a href="#" class="w3-bar-item w3-button" style="width:25% !important">HOME</a>
+    <a href="#about" class="w3-bar-item w3-button" style="width:25% !important">ABOUT</a>
+    <a href="#projects" class="w3-bar-item w3-button" style="width:25% !important">PROJECTS</a>
+    <a href="#contact" class="w3-bar-item w3-button" style="width:25% !important">CONTACT</a>
+  </div>
+</div>
+
+<!-- Page Content -->
+<div class="w3-padding-large" id="main">
+
+  <!-- Home -->
+  <header class="w3-container w3-padding-32 w3-center w3-black" id="home">
+    <h1 class="w3-jumbo">Minn Chit Thu(Kagame)</h1>
+    <p>Network Engineer</p>
+    <img src="Minn.jpg" alt="boy" class="w3-image" width="992" height="1108">
+  </header>
+
+  <!-- About -->
+  <div class="w3-content w3-justify w3-text-grey w3-padding-64" id="about">
+    <h2 class="w3-text-light-grey">About Me</h2>
+    <hr style="width:200px" class="w3-opacity">
+    <p>
+      I am a responsible and motivated student with a strong interest in Information Technology. After completing Grade 9, I pursued my passion for IT by joining Info Myanmar Vocational School, where I successfully passed all subjects with good results. Through my studies, I gained practical experience in programming, networking, hardware basics, and IT systems. I am eager to continue developing my skills and aim to become a skilled and reliable IT professional, with a particular focus on networking and system administration.
+    </p>
+    <h3 class="w3-padding-16 w3-text-light-grey">My Skills</h3>
+    <p class="w3-wide">Networking</p>
+    <div class="w3-white"><div class="w3-dark-grey" style="height:28px;width:85%"></div></div>
+    <p class="w3-wide">Web Development</p>
+    <div class="w3-white"><div class="w3-dark-grey" style="height:28px;width:80%"></div></div>
+    <p class="w3-wide">Hardware Troubleshooting</p>
+    <div class="w3-white"><div class="w3-dark-grey" style="height:28px;width:75%"></div></div>
+  </div>
+
+  <!-- Projects -->
+  <div class="w3-padding-64 w3-content" id="projects">
+    <h2 class="w3-text-light-grey">My Projects</h2>
+    <hr style="width:200px" class="w3-opacity">
+
+    <!-- Project 1 -->
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div>
+        <img src="First.png" style="width:100%">
+        <div class="w3-card">
+          <h3>Personal Portfolio Website</h3>
+          <p><b>Role:</b> Designer & Developer</p>
+          <p><b>What I Did:</b> Created a responsive personal website using HTML, CSS, and W3.CSS framework to showcase my skills and projects.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div>
+        <img src="Cico.png" style="width:100%">
+        <div class="w3-card">
+          <h3>Networking Lab Practice</h3>
+          <p><b>Role:</b> Network Student</p>
+          <p><b>What I Did:</b> Configured machines using VMware, VirtualBox, and Cisco Packet Tracer to practice routing, switching, and network security basics.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div>
+        <img src="Hardware.webp" style="width:100%">
+        <div class="w3-card">
+          <h3>Hardware Practice at Info Myanmar</h3>
+          <p><b>Role:</b> Student</p>
+          <p><b>What I Did:</b> Learned hardware troubleshooting, assembly, and system setup with guidance from experienced engineers and system administrators.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="w3-padding-64 w3-content w3-text-grey" id="contact">
+    <h2 class="w3-text-light-grey">Contact Me</h2>
+    <hr style="width:200px" class="w3-opacity">
+    <div class="w3-section">
+      <p><i class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Yangon, Myanmar</p>
+      <p><i class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Phone: +95 9969233986</p>
+      <p><i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Email: cminn6656@mail.com</p>
+      <div id="container">
+    <div id="con5">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.0595385142574!2d96.1274789749213!3d16.823402183970753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c194ca86d95555%3A0x66fef13306f8e1f8!2sInfo%20Myanmar%20Vocational%20School!5e0!3m2!1sen!2smm!4v1724845703980!5m2!1sen!2smm" width="500" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div><br>
+  </div>
+
+  <!-- Footer -->
+  <footer class="w3-content w3-padding-64 w3-text-grey w3-xlarge">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+    <p class="w3-medium">Powered by <a href="https://www.w3schools.com/w3css/" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+  </footer>
+</div>
+
+</body>
+</html>
